@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Продукти</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Продукти</h1>
+  <nav>
+    <a href="index.html">Головна</a>
+    <a href="products.html">Продукти</a>
+    <a href="contact.html">Контакти</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Список продуктів</h2>
+  <div id="products"></div>
+</main>
+
+<script>
+let container = document.getElementById("products");
+
+// Генеруємо 1000 елементів (створює навантаження)
+for (let i = 1; i <= 1000; i++) {
+  let div = document.createElement("div");
+  div.className = "card";
+  div.innerText = "Продукт №" + i;
+  container.appendChild(div);
+}
+</script>
+
+</body>
+</html>
